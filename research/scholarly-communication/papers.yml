@@ -198,6 +198,28 @@
 
 # ── Conferences / Invited Talks ───────────────────────────────────────────────
 
+- title: "What it takes for a university to change research assessment: the case of Complutense University of Madrid"
+  date: "2026-11-19"
+  authors: "Perakakis, P."
+  year: 2026
+  journal: "Slovenian Open Science Day 2026, The Knowledge Network 2026"
+  volume: "Ljubljana, Slovenia"
+  description: "Keynote on how UCM is changing research assessment, from the doctoral award to the evaluation of its research institutes."
+  section: "Conferences"
+  categories:
+    - Research evaluation
+    - Publishing reform
+  links:
+    - name: "Post"
+      url: "/blog/open-science-day-ljubljana-2026.html"
+      icon: "bi bi-file-text"
+    - name: "Slides"
+      url: "/blog/assets/Ljubljana_OSD_Perakakis_2026-11-19.pdf"
+      icon: "bi bi-file-earmark-pdf"
+    - name: "Video"
+      url: "https://video.arnes.si/watch/3cpq3cm488d2"
+      icon: "bi bi-play-circle"
+
 - title: "Replacing academic journals with repositories and peer communities"
   date: "2026-11-04"
   authors: "Perakakis, P."

@@ -835,7 +835,7 @@
 - title: "Are University ratings useful?"
   date: "2014"
   year: 2014
-  url: "https://www.tovima.gr/science/article/?aid=610392"
+  url: "https://web.archive.org/web/20171004145220/http://www.tovima.gr/science/article/?aid=610392"
   source: "To Vima"
   description: "Commentary on the usefulness of university rankings."
   section: "News"
@@ -853,6 +853,18 @@
   categories:
     - Open access
     - Publishing reform
+
+- title: "Los científicos pagaron unos 1.000 millones de euros en cuatro años a las grandes editoriales para publicar sus estudios en abierto"
+  date: "2023-11-21"
+  year: 2023
+  url: "https://elpais.com/ciencia/2023-11-21/los-cientificos-pagaron-unos-1000-millones-de-euros-en-cuatro-anos-a-las-grandes-editoriales-para-publicar-sus-estudios-en-abierto.html"
+  source: "El País"
+  description: "Article by Manuel Ansede on the article processing charges paid to the large publishers, citing the Psicológica model in DIGITAL.CSIC and the no-pay publishing letter in Nature."
+  section: "News"
+  categories:
+    - Open access
+    - Publishing reform
+    - Research evaluation
 
 
 #     [New forms of open peer review will allow academics to separate scholarly evaluation from academic journals.](http://blogs.lse.ac.uk/impactofsocialsciences/2013/08/20/libre-project-open-peer-review-perakakis/) Impact of Social Sciences, London School of Economics.

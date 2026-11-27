@@ -56,7 +56,7 @@ An invited doctoral course on **open science, research integrity, and the reform
 
 [<i class="bi bi-mortarboard"></i> Reproducible Research & Open Science — details, editions & venues](../../teaching/open-science-reproducibility/index.qmd){.btn .btn-outline-primary .btn-sm}
 
-## In the News
+## In the Media
 
 :::{#news}
 :::

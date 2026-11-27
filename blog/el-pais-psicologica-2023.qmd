@@ -1,0 +1,14 @@
+---
+title: "El País recoge el modelo de publicación de Psicológica"
+date: 2023-11-21
+description: "Un artículo de Manuel Ansede en El País sobre lo que pagan los científicos a las grandes editoriales por publicar en abierto cita el modelo de Psicológica en DIGITAL.CSIC."
+categories: [News & Events, Scholarly Communication, Psicológica]
+image: assets/logos-psicologica-csic.png
+lang: es
+---
+
+El 21 de noviembre de 2023, Manuel Ansede publicó en *El País* el artículo «<a href="https://elpais.com/ciencia/2023-11-21/los-cientificos-pagaron-unos-1000-millones-de-euros-en-cuatro-anos-a-las-grandes-editoriales-para-publicar-sus-estudios-en-abierto.html" target="_blank" rel="noopener">Los científicos pagaron unos 1.000 millones de euros en cuatro años a las grandes editoriales para publicar sus estudios en abierto</a>». El punto de partida fue un estudio de Stefanie Haustein y su equipo, de la Universidad de Ottawa, que estima cuánto ingresaron las cinco grandes editoriales comerciales por las tasas de publicación en acceso abierto entre 2015 y 2018. Según esa estimación, dos revistas de Springer Nature, *Scientific Reports* y *Nature Communications*, se llevaron la mayor parte de esos ingresos.
+
+El artículo menciona la carta que Isabel Bernal, del CSIC, y yo publicamos en *Nature* en julio de ese año, «<a href="https://doi.org/10.1038/d41586-023-02315-z" target="_blank" rel="noopener">No-pay publishing: use institutional repositories</a>», y describe el modelo de <a href="https://psicologicajournal.com/" target="_blank" rel="noopener">*Psicológica*</a>, la revista de la Sociedad Española de Psicología Experimental. La revista se publica en acceso abierto diamante en DIGITAL.CSIC, el repositorio institucional del CSIC, y el coste de publicación de cada artículo ronda los 30 euros. El acuerdo entre la revista y el repositorio se anunció en una [nota de prensa conjunta](psicologica-digital-csic.qmd) en febrero de 2022.
+
+Sobre *Psicológica*, Ansede recogió mi opinión de que «nuestro caso demuestra que es un modelo factible, pero faltan algunas piezas, como los incentivos a las comunidades académicas». La ANECA acababa de publicar entonces una propuesta para cambiar los criterios de evaluación del profesorado, y la valoré como «un paso en la dirección correcta» para dejar atrás «el sistema de revistas de pago y publicación fácil».

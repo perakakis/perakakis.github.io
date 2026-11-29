@@ -187,6 +187,28 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-news .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-date','listing-year','listing-url','listing-source','listing-description','listing-section','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      
+      searchColumns: ["listing-title","listing-date","listing-year","listing-url","listing-source","listing-description","listing-section","listing-categories"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-news'] = new List('listing-news', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
   </script>
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-YBLEE7645S"></script>
 
@@ -339,9 +361,10 @@ window.Quarto = {
   <li><a href="#preregistrations" id="toc-preregistrations" class="nav-link" data-scroll-target="#preregistrations">Preregistrations</a></li>
   <li><a href="#conferences" id="toc-conferences" class="nav-link" data-scroll-target="#conferences">Conferences</a></li>
   <li><a href="#funded-projects" id="toc-funded-projects" class="nav-link" data-scroll-target="#funded-projects">Funded projects</a></li>
+  <li><a href="#in-the-media" id="toc-in-the-media" class="nav-link" data-scroll-target="#in-the-media">In the Media</a></li>
   </ul>
 </nav>
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(13)</span></div><div class="category" data-category="QWZmZWN0JTIwc2hpZnQlMjByYXRpbw==">Affect shift ratio <span class="quarto-category-count">(6)</span></div><div class="category" data-category="QmlzdGFiaWxpdHk=">Bistability <span class="quarto-category-count">(3)</span></div><div class="category" data-category="Qm9ydXRh">Boruta <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q09WSUQtMTk=">COVID-19 <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q3Jvc3MtY3VsdHVyYWw=">Cross-cultural <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TGluayUyMGNvbW11bml0aWVz">Link communities <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TWFjaGluZSUyMGxlYXJuaW5n">Machine learning <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TWVudGFsJTIwaGVhbHRo">Mental health <span class="quarto-category-count">(2)</span></div><div class="category" data-category="TmV0d29yayUyMGFuYWx5c2lz">Network analysis <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UEJBVA==">PBAT <span class="quarto-category-count">(4)</span></div><div class="category" data-category="U2Vjb25kYXJ5JTIwZGF0YSUyMGFuYWx5c2lz">Secondary data analysis <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U21hcnRwaG9uZSUyMGFwcA==">Smartphone app <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VFMtQm9ydXRh">TS-Boruta <span class="quarto-category-count">(1)</span></div><div class="category" data-category="V2VsbC1iZWluZw==">Well-being <span class="quarto-category-count">(7)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(14)</span></div><div class="category" data-category="QWZmZWN0JTIwc2hpZnQlMjByYXRpbw==">Affect shift ratio <span class="quarto-category-count">(6)</span></div><div class="category" data-category="QmlzdGFiaWxpdHk=">Bistability <span class="quarto-category-count">(3)</span></div><div class="category" data-category="Qm9ydXRh">Boruta <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q09WSUQtMTk=">COVID-19 <span class="quarto-category-count">(2)</span></div><div class="category" data-category="Q3Jvc3MtY3VsdHVyYWw=">Cross-cultural <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TGluayUyMGNvbW11bml0aWVz">Link communities <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TWFjaGluZSUyMGxlYXJuaW5n">Machine learning <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TWVudGFsJTIwaGVhbHRo">Mental health <span class="quarto-category-count">(2)</span></div><div class="category" data-category="TmV0d29yayUyMGFuYWx5c2lz">Network analysis <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UEJBVA==">PBAT <span class="quarto-category-count">(4)</span></div><div class="category" data-category="UG9saXRpY2FsJTIwcHN5Y2hvbG9neQ==">Political psychology <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U2Vjb25kYXJ5JTIwZGF0YSUyMGFuYWx5c2lz">Secondary data analysis <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U21hcnRwaG9uZSUyMGFwcA==">Smartphone app <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VFMtQm9ydXRh">TS-Boruta <span class="quarto-category-count">(1)</span></div><div class="category" data-category="V2VsbC1iZWluZw==">Well-being <span class="quarto-category-count">(8)</span></div></div></div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
@@ -1098,6 +1121,58 @@ window.Quarto = {
                     </div>
                     
 
+                    
+                </div>
+            </div>
+        </li>
+    
+</ul>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="in-the-media" class="level2">
+<h2 class="anchored" data-anchor-id="in-the-media">In the Media</h2>
+<div id="listing-news" class="quarto-listing quarto-listing-container-custom">
+<div class="pub-list">
+<ul class="list">
+    
+        <li class="pub-item" data-index="0" data-categories="V2VsbC1iZWluZyUyQ0NPVklELTE5JTJDUG9saXRpY2FsJTIwcHN5Y2hvbG9neQ==" data-listing-date-sort="1795824000000">
+            <div class="pub-row">
+                <div class="pub-body">
+                    <div class="pub-content listing-pub-info">
+                        
+                        <p><strong><a href="https://www.in.gr/2026/11/28/world/ekloges-stin-ispania-ellinas-kathigitis-eksigei-giati-oi-psifoforoi-einai-egklovismenoi-anamesa-sti-gnostiki-koposi-kai-ton-fovo/" target="_blank">Εκλογές στην Ισπανία: Έλληνας καθηγητής εξηγεί γιατί οι ψηφοφόροι είναι εγκλωβισμένοι ανάμεσα στη γνωστική κόπωση και τον φόβο</a></strong></p>
+                        
+                        <p class="news-meta">
+                            
+                            <span><i class="bi bi-newspaper"></i>in.gr</span>
+                            
+                            
+                            <span class="ms-2"><i class="bi bi-calendar3"></i>2026</span>
+                            
+                        </p>
+                        
+                        <p class="pub-description">Interview by Vangelis Georgiou (in Greek) on the Spanish elections: noise—instead of information—produces cognitive fatigue that results in a need for simple narratives. Fear as appraisal shaped by socioeconomic inequality that generate feelings of vulnerability and insecurity. Draws on the CoVidAffect real-time mood monitoring during the 2020 lockdown.</p>
+                        
+                    </div>
+
+                    
+                    <div class="pub-categories">
+                        
+                            <span class="pub-category"><a href="#category=Well-being">
+                                Well-being
+                            </a></span>
+                        
+                            <span class="pub-category"><a href="#category=COVID-19">
+                                COVID-19
+                            </a></span>
+                        
+                            <span class="pub-category"><a href="#category=Political psychology">
+                                Political psychology
+                            </a></span>
+                        
+                    </div>
                     
                 </div>
             </div>

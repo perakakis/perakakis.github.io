@@ -34,6 +34,13 @@ listing:
       section: "Funding"
     sort: "date desc"
     template: ../../html/research/listing-funding.ejs
+  - id: news
+    contents: papers.yml
+    include:
+      section: "News"
+    sort: "date desc"
+    template: ../../html/research/listing-news.ejs
+    page-size: 100
 ---
 
 ::: {.programme-overview}
@@ -73,4 +80,9 @@ Having established that shift dynamics are robust predictors of well-being, we n
 ## Funded projects
 
 :::{#funding}
+:::
+
+## In the Media
+
+:::{#news}
 :::

@@ -1,0 +1,22 @@
+---
+title: "Replacing commercial publishers: lunch seminar at the National Museum of Natural Sciences (MNCN-CSIC)"
+date: 2026-12-03
+description: "Lunch seminar at the Department of Biogeography and Global Change of the MNCN-CSIC on research assessment reform and publication in institutional repositories with open peer review. Slides included."
+categories: [News & Events, Talks & Presentations, Scholarly Communication, Slides]
+image: assets/mncn-csic-2026.png
+---
+
+Today, 3 December, I am giving a lunch seminar at the Department of Biogeography and Global Change of the National Museum of Natural Sciences (MNCN-CSIC) in Madrid, at the invitation of Ana Rey. The talk, *Replacing commercial publishers with scholarly communities and institutional repositories*, covers what CoARA's research assessment reform means in practice for researchers, and how scholarly communities can run publication themselves through institutional repositories with open peer review, using the example of Psicológica, published in DIGITAL.CSIC since 2022.
+
+<div style="margin: 2rem 0; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 24px rgba(0,0,0,0.15);">
+  <iframe
+    src="/talks/mncn-csic-2026/"
+    style="width: 100%; aspect-ratio: 16/9; border: none; display: block;"
+    title="Replacing commercial publishers with scholarly communities and institutional repositories: slides"
+    loading="lazy"
+    allowfullscreen>
+  </iframe>
+</div>
+
+[<i class="bi bi-easel"></i> Open the slides in a new tab](/talks/mncn-csic-2026/){.btn .btn-outline-primary .btn-sm target="_blank"}
+[<i class="bi bi-file-earmark-pdf"></i> Slides (PDF)](/talks/mncn-csic-2026/mncn-csic-2026.pdf){.btn .btn-outline-primary .btn-sm target="_blank"}

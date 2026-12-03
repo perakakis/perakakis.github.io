@@ -6,6 +6,7 @@ listing:
   - id: recent-posts
     contents:
       # - blog/rethinking-affect.qmd
+      - blog/mncn-csic-2026.qmd
       - blog/open-science-day-ljubljana-2026.qmd
       - blog/brainhack-donostia-2026.qmd
       - blog/jornada-coara-ucm-2026.qmd

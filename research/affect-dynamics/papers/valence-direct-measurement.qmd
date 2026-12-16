@@ -11,6 +11,8 @@ date: "2026"
 citation:
   type: article-journal
   container-title: "Affective Science"
+  volume: 7
+  page: 668-682
   doi: 10.1007/s42761-026-00382-9
   url: https://pandelisperakakis.info/research/affect-dynamics/papers/valence-direct-measurement.html
   pdf-url: https://pandelisperakakis.info/research/affect-dynamics/assets/Goicoechea_2026_Feel_direct_valence_measurement.pdf
@@ -19,7 +21,7 @@ google-scholar: true
 toc: false
 ---
 
-Author-submitted manuscript, self-archived on this server. The version of record is published in *Affective Science*.
+Author-submitted manuscript, self-archived on this server. The version of record is published in *Affective Science*, 7, 668–682, [doi.org/10.1007/s42761-026-00382-9](https://doi.org/10.1007/s42761-026-00382-9).
 
 We replicate and extend our previous findings, providing robust evidence that how individuals move between affective states may be more diagnostic of psychological functioning than the typical intensity or variability of those states.
 
